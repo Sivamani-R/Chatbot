@@ -1,0 +1,36 @@
+.input-container {
+    display: flex;
+    margin-bottom: 60px;
+}
+
+.send-button {
+    background-color: rgb(25, 135, 84);
+    font-size: 15px;
+    border: none;
+    padding: 13px 20px;
+    color: white;
+    border-radius: 10px;
+    cursor: pointer;
+    margin-right: 7px;
+
+}
+
+.input-box {
+    padding: 13px;
+    border-radius: 10px;
+    border-width: 1px;
+    width: 470px;
+    margin-right: 10px;
+    font-size: 15px;
+    flex-grow: 1;
+}
+
+.clear-button {
+    padding-right: 10px;
+    padding-left: 10px;
+    border: none;
+    border-radius: 10px;
+    background-color: rgb(210, 207, 207);
+    cursor: pointer;
+
+}
